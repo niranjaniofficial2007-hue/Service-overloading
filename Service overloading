@@ -1,0 +1,28 @@
+public class ServiceOverloading {
+
+    // Service 1: Basic Service
+    void service(String name) {
+        System.out.println("Basic Service for " + name);
+    }
+
+    // Service 2: Premium Service
+    void service(String name, int duration) {
+        System.out.println("Premium Service for " + name + 
+                           " for " + duration + " hours");
+    }
+
+    // Service 3: VIP Service
+    void service(String name, int duration, double cost) {
+        System.out.println("VIP Service for " + name + 
+                           " | Duration: " + duration + 
+                           " hours | Cost: " + cost);
+    }
+
+    public static void main(String[] args) {
+        ServiceOverloading obj = new ServiceOverloading();
+
+        obj.service("Rahul");
+        obj.service("Anita", 3);
+        obj.service("Karan", 5, 2500.0);
+    }
+}
